@@ -1,3 +1,5 @@
+https://taskroy.github.io/gold_calculator/ 
+
 # Gold Making Charge Calculator
 
 Works out how much a UAE gold shop is charging on top of the gold (the factory cut per gram).
